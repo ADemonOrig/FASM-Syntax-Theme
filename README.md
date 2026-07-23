@@ -1,4 +1,4 @@
-# FASM-Syntax-Theme
+# FASM Syntax Theme
 
 for FASM
 
