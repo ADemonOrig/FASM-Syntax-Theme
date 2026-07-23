@@ -1,0 +1,12 @@
+{
+    '.source.fasm': {
+        'Method documentation': {
+            'prefix': 'doc'
+            'body': '; '
+        }
+        'label with colon': {
+            'prefix': ':\\s*'
+            'body': ':\n    '
+        }
+    }
+}

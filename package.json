@@ -1,0 +1,7 @@
+{
+    "name": "FASM",
+    "version": "1.0.0",
+    "description": "Language package for ASM (FASM)",
+    "keywords": ["language", "grammar"],
+    "engines": {"atom": ">=1.0.0 <2.0.0"}
+}
