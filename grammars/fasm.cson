@@ -83,7 +83,7 @@
     {
         'match': '(?<![a-zA-Z0-9_\\.\\?@])([A-Z_\\.\\?@][A-Z0-9_\\.\\?@]*)\\s+((?i:db|dd|df|dp|dq|dt|du|dw|rb|rd|rf|rp|rq|rt|rw))(?![a-zA-Z0-9_\\.\\?@])'
         'captures': {
-            '1': {'name': 'fasm.variable'}
+            '1': {'name': 'fasm.vconstant'}
             '2': {'name': 'fasm.type'}
         }
     }
