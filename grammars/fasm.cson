@@ -123,7 +123,7 @@
         'name': 'fasm.register'
     }
     {
-        'match': '(?<![a-zA-Z0-9_\\.\\?@])(?i:arm|arm64|ascii|binary|bin|boot|bss|code|coff|coff64|compact|console|const|crt|data|debug|discardable|dll|dos|dwarf|dynamic|dynsym|edata|eh_frame|elf|elf64|executable|export|fini_array|flat|gnu_hash|gnu_relro|gnu_stack|gui|hash|ia64|idata|info|init_array|interp|large|linear|linkinfo|medium|ms|ms64|mz|native|nobits|nopage|notcached|note|object|pdata|pe|pe64|preorder|progbits|readable|rela|reloc|resource|rdata|shareable|shared|small|so|stabs|strip|strtab|symtab|text|tls|utf16|utf32|utf8|writable|x86|xdata|__FILE__|__LINE__|__DATE__|__TIME__|__TIMESTAMP__|__FASM__|__FASM_MAJOR__|__FASM_MINOR__|__FASM_REVISION__|__OUTPUT_FORMAT__|__BITS__|__SECTION__)(?![a-zA-Z0-9_\\.\\?@])'
+        'match': '(?<![a-zA-Z0-9_\\.\\?@])(?i:arm|arm64|ascii|binary|bin|boot|bss|code|coff|coff64|compact|console|const|crt|data|debug|discardable|dll|dos|dwarf|dynamic|dynsym|edata|eh_frame|elf|elf64|executable|export|fini_array|flat|gnu_hash|gnu_relro|gnu_stack|gui|hash|ia64|idata|info|init_array|interp|large|linear|linkinfo|medium|ms|ms64|mz|native|nobits|nopage|notcached|note|object|pdata|pe|pe64|preorder|progbits|readable|rela|reloc|resource|rdata|shareable|shared|small|so|stabs|strip|strtab|symtab|text|tls|utf16|utf32|utf8|writable|writeable|x86|xdata|__FILE__|__LINE__|__DATE__|__TIME__|__TIMESTAMP__|__FASM__|__FASM_MAJOR__|__FASM_MINOR__|__FASM_REVISION__|__OUTPUT_FORMAT__|__BITS__|__SECTION__)(?![a-zA-Z0-9_\\.\\?@])'
         'name': 'fasm.mconstant'
     }
     {
