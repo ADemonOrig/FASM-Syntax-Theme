@@ -1,7 +1,7 @@
 # FASM-Syntax-Theme
 
-for compiler FASM x86/x64
+for FASM
 
-for files .s .S .asm .inc .fasm
+for *.s *.S *.asm *.inc *.fasm
 
-for ide pulsar
+for IDE Pulsar
